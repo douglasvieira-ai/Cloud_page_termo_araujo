@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
-  <title>Benef�cios e Programas Araujo | Cuidado e Economia para Voc�</title>
-  <meta name="description" content="Conhe�a os 5 programas de benef�cios da Drogaria Araujo: Medicamento em Dia, Baixou o Pre�o, Calend�rio Vacinal Infantil, Segunda Dose de Vacinas e Leve de Novo.">
+  <title>Benefícios e Programas Araujo | Cuidado e Economia para Você</title>
+  <meta name="description" content="Conheça os 5 programas de benefícios da Drogaria Araujo: Medicamento em Dia, Baixou o Preço, Calendário Vacinal Infantil, Segunda Dose de Vacinas e Leve de Novo.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
       }
     }
 
-    /* ==================== BARRA DE SIMULA��O QA ==================== */
+    /* ==================== BARRA DE SIMULAÇÃO QA ==================== */
     .qa-simulator-bar {
       background: #1C1F24;
       color: #fff;
@@ -379,7 +379,7 @@
       line-height: 1.5;
     }
 
-    /* ==================== NAVEGA��O POR ABAS ==================== */
+    /* ==================== NAVEGAÇÃO POR ABAS ==================== */
     .programs-nav-bar {
       background: var(--bg-white);
       border-bottom: 1px solid var(--border-light);
@@ -425,7 +425,7 @@
       color: var(--araujo-navy);
     }
 
-    /* ==================== SE��O PRINCIPAL DOS PROGRAMAS ==================== */
+    /* ==================== SEÇÃO PRINCIPAL DOS PROGRAMAS ==================== */
     .programs-section {
       padding: 40px 0 64px;
     }
@@ -925,7 +925,7 @@
       }
     }
 
-    /* Coluna Esquerda: Conte�do */
+    /* Coluna Esquerda: Conteúdo */
     .lpServiceHighlightPhoto__content {
       max-width: 400px;
     }
@@ -1031,7 +1031,7 @@
       box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
     }
 
-    /* Coluna Direita: Painel de Servi�os */
+    /* Coluna Direita: Painel de Serviços */
     .lpServiceHighlightPhoto__servicesPanel {
       display: flex;
       gap: 16px;
@@ -1172,6 +1172,199 @@
       }
     }
 
+    /* ==================== TERMS DRAWER MODAL ==================== */
+    .termsDrawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 9999;
+      visibility: hidden;
+      opacity: 0;
+      transition: visibility 0s linear 0.3s, opacity 0.3s ease;
+    }
+
+    .termsDrawer.is-open {
+      visibility: visible;
+      opacity: 1;
+      transition: visibility 0s linear 0s, opacity 0.3s ease;
+    }
+
+    .termsDrawer__overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(2px);
+    }
+
+    .termsDrawer__content {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      max-width: 560px;
+      height: 100%;
+      background: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .termsDrawer.is-open .termsDrawer__content {
+      transform: translateX(0);
+    }
+
+    .termsDrawer__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-light);
+      background: var(--bg-white);
+      flex-shrink: 0;
+    }
+
+    .termsDrawer__title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--araujo-navy);
+      margin: 0;
+    }
+
+    .termsDrawer__close {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border: none;
+      background: var(--bg-page);
+      border-radius: 50%;
+      color: var(--text-body);
+      font-size: 18px;
+      transition: all 0.2s ease;
+    }
+
+    .termsDrawer__close:hover {
+      background: var(--araujo-blue-soft);
+      color: var(--araujo-navy);
+    }
+
+    .newicon-close::before {
+      content: "✕";
+      font-style: normal;
+    }
+
+    .termsDrawer__body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+    }
+
+    .termsDrawer__richText {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-body);
+    }
+
+    .legalText h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--araujo-navy);
+      margin: 0 0 16px 0;
+    }
+
+    .legalText h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--araujo-navy);
+      margin: 24px 0 12px 0;
+    }
+
+    .legalText p {
+      margin: 0 0 12px 0;
+    }
+
+    .legalText ul,
+    .legalText ol {
+      margin: 0 0 16px 0;
+      padding-left: 24px;
+    }
+
+    .legalText li {
+      margin-bottom: 8px;
+    }
+
+    .legalText strong {
+      color: var(--text-primary);
+    }
+
+    .legalText__box {
+      background: var(--araujo-blue-soft);
+      border-left: 4px solid var(--araujo-blue-primary);
+      padding: 16px 20px;
+      margin: 20px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .legalText__box h3 {
+      margin-top: 0;
+      color: var(--araujo-navy);
+    }
+
+    .legalText__box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .termsDrawer__footer {
+      padding: 20px 24px;
+      border-top: 1px solid var(--border-light);
+      background: var(--bg-white);
+      flex-shrink: 0;
+    }
+
+    .termsDrawer__accept {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 52px;
+      background: var(--araujo-blue-primary);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-pill);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
+      box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+    }
+
+    .termsDrawer__accept:hover {
+      background: var(--araujo-blue-hover);
+    }
+
+    .termsDrawer__accept:active {
+      transform: scale(0.98);
+    }
+
+    /* Prevent body scroll when drawer is open */
+    body.drawer-open {
+      overflow: hidden;
+    }
+
+    @media (max-width: 600px) {
+      .termsDrawer__content {
+        max-width: 100%;
+      }
+    }
+
     /* ==================== FOOTER ==================== */
     .araujo-footer {
       background: var(--bg-white);
@@ -1198,9 +1391,9 @@
 </head>
 <body>
 
-  <!-- BARRA DE SIMULA��O QA -->
+  <!-- BARRA DE SIMULAÇÃO QA -->
   <div class="qa-simulator-bar" id="qaBar">
-    <span>Simulador de Cen�rio (CRM):</span>
+    <span>Simulador de Cenário (CRM):</span>
     <button type="button" class="qa-btn active" onclick="setAuthState(false, false, this)">1. Cliente Deslogado</button>
     <button type="button" class="qa-btn" onclick="setAuthState(true, false, this)">2. Logado SEM Opt-in</button>
     <button type="button" class="qa-btn" onclick="setAuthState(true, true, this)">3. Logado COM Opt-in</button>
@@ -1211,7 +1404,7 @@
     <div class="container araujo-header__inner">
       <a href="https://www.araujo.com.br/" class="araujo-brand" aria-label="Drogaria Araujo">
         <img width="150" height="28" src="data:image/webp;base64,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" alt="Drogaria Araujo" style="height: 28px; width: auto;">
-        <span class="araujo-brand__tag">Programas de Benef�cios</span>
+        <span class="araujo-brand__tag">Programas de Benefícios</span>
       </a>
       <div class="araujo-header__actions">
         <a href="https://www.araujo.com.br/login?n=1" id="headerAccountLink" class="header-account-btn">
@@ -1232,14 +1425,14 @@
         <div class="hero-badge">
           <span>?</span> Cuidado Proativo &amp; Economia
         </div>
-        <h1 class="hero-title">Benef�cios Araujo pensados para cuidar de voc� todos os dias</h1>
+        <h1 class="hero-title">Benefícios Araujo pensados para cuidar de você todos os dias</h1>
         <p class="hero-subtitle">
-          Ative gratuitamente os programas inteligentes da Drogaria Araujo e receba lembretes de tratamento, alertas de vacinas, avisos de queda de pre�o e atalhos para os produtos que voc� mais usa.
+          Ative gratuitamente os programas inteligentes da Drogaria Araujo e receba lembretes de tratamento, alertas de vacinas, avisos de queda de preço e atalhos para os produtos que você mais usa.
         </p>
         <div class="hero-pills">
           <a href="#medicamento-em-dia" class="hero-pill-link"><img src="SCR/frasco medicamento.svg" alt="" aria-hidden="true">Medicamento em Dia</a>
-          <a href="#baixou-o-preco" class="hero-pill-link"><img src="SCR/baixou o pre�o.svg" alt="" aria-hidden="true">Baixou o Pre�o</a>
-          <a href="#calendario-vacinal" class="hero-pill-link"><img src="SCR/calend�rio vacinal.svg" alt="" aria-hidden="true">Calend�rio Vacinal Infantil</a>
+          <a href="#baixou-o-preco" class="hero-pill-link"><img src="SCR/baixou o preço.svg" alt="" aria-hidden="true">Baixou o Preço</a>
+          <a href="#calendario-vacinal" class="hero-pill-link"><img src="SCR/calendário vacinal.svg" alt="" aria-hidden="true">Calendário Vacinal Infantil</a>
           <a href="#segunda-dose" class="hero-pill-link"><img src="SCR/segunda dose.svg" alt="" aria-hidden="true">Segunda Dose de Vacinas</a>
           <a href="#leve-de-novo" class="hero-pill-link"><img src="SCR/leve de novo.svg" alt="" aria-hidden="true">Leve de Novo</a>
         </div>
@@ -1251,24 +1444,24 @@
     </div>
   </section>
 
-  <!-- NAVEGA��O -->
-  <nav class="programs-nav-bar" aria-label="Navega��o dos Programas Araujo">
+  <!-- NAVEGAÇÃO -->
+  <nav class="programs-nav-bar" aria-label="Navegação dos Programas Araujo">
     <div class="container programs-nav-scroll">
       <a href="#medicamento-em-dia" class="program-tab-btn active">1. Medicamento em Dia</a>
-      <a href="#baixou-o-preco" class="program-tab-btn">2. Baixou o Pre�o</a>
-      <a href="#calendario-vacinal" class="program-tab-btn">3. Calend�rio Vacinal Infantil</a>
+      <a href="#baixou-o-preco" class="program-tab-btn">2. Baixou o Preço</a>
+      <a href="#calendario-vacinal" class="program-tab-btn">3. Calendário Vacinal Infantil</a>
       <a href="#segunda-dose" class="program-tab-btn">4. Segunda Dose de Vacinas</a>
       <a href="#leve-de-novo" class="program-tab-btn">5. Leve de Novo</a>
     </div>
   </nav>
 
-  <!-- CONTE�DO PRINCIPAL -->
+  <!-- CONTEÚDO PRINCIPAL -->
   <main class="programs-section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-header__title">Conhe�a os 5 Programas Araujo</h2>
+        <h2 class="section-header__title">Conheça os 5 Programas Araujo</h2>
         <p class="section-header__desc">
-          Uma experi�ncia integrada entre Site, App, WhatsApp, Drogatel e nossas lojas f�sicas para facilitar sua rotina de sa�de e bem-estar.
+          Uma experiência integrada entre Site, App, WhatsApp, Drogatel e nossas lojas físicas para facilitar sua rotina de saúde e bem-estar.
         </p>
       </div>
     </div>
@@ -1276,11 +1469,11 @@
     <!-- 1. MEDICAMENTO EM DIA - Layout com Foto -->
     <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--beige" id="medicamento-em-dia">
       <div class="container lpServiceHighlightPhoto__inner">
-        <!-- Coluna Esquerda: Conte�do Texto -->
+        <!-- Coluna Esquerda: Conteúdo Texto -->
         <div class="lpServiceHighlightPhoto__content">
           <div class="lpServiceHighlightPhoto__brand">
             <img src="SCR/frasco medicamento.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
-            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #007AFF;">Sa�de</span></span>
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #007AFF;">Saúde</span></span>
           </div>
           <h2 class="lpServiceHighlightPhoto__title">Seu tratamento, sempre<br>em dia</h2>
           <p class="lpServiceHighlightPhoto__text">
@@ -1295,12 +1488,12 @@
         <div class="lpServiceHighlightPhoto__imageWrapper">
           <img 
             src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop&crop=faces" 
-            alt="Profissional de sa�de sorrindo" 
+            alt="Profissional de saúde sorrindo" 
             class="lpServiceHighlightPhoto__image"
           >
         </div>
 
-        <!-- Coluna Direita: Cards de Servi�os -->
+        <!-- Coluna Direita: Cards de Serviços -->
         <div class="lpServiceHighlightPhoto__servicesPanel">
           <div class="lpServiceHighlightPhoto__servicesHeader">
             <span class="lpServiceHighlightPhoto__servicesLabel">O serviço de</span>
@@ -1508,12 +1701,122 @@
     <div class="container">
       <div class="araujo-footer__links">
         <a href="https://www.araujo.com.br/termos-de-uso">Termos de Uso</a>
-        <a href="https://www.araujo.com.br/politica-de-privacidade">Pol�tica de Privacidade</a>
+        <a href="https://www.araujo.com.br/politica-de-privacidade">Política de Privacidade</a>
         <a href="https://www.araujo.com.br/fale-conosco">Fale Conosco</a>
       </div>
-      <p>� 2024 Drogaria Araujo S.A. Todos os direitos reservados. CNPJ: 17.256.512/0001-87</p>
+      <p>© 2024 Drogaria Araujo S.A. Todos os direitos reservados. CNPJ: 17.256.512/0001-87</p>
     </div>
   </footer>
+
+  <!-- TERMS DRAWER MODAL -->
+  <div class="termsDrawer" id="termsDrawer" role="dialog" aria-modal="true" aria-labelledby="termsDrawerTitle">
+    <div class="termsDrawer__overlay js-terms-drawer-close"></div>
+    <div class="modal-content termsDrawer__content">
+      <div class="termsDrawer__header">
+        <h2 class="termsDrawer__title js-terms-drawer-title" id="termsDrawerTitle">Termo de Consentimento</h2>
+        <button type="button" class="termsDrawer__close js-terms-drawer-close" data-dismiss="modal" aria-label="Fechar">
+          <i class="newicon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="termsDrawer__body">
+        <div class="termsDrawer__richText js-terms-drawer-body">
+          <div class="legalText legalText--consent">
+            <h2>PERSONALIZAÇÃO DE OFERTAS E COMUNICAÇÕES</h2>
+            <p>Bem-vindo à <strong>Drogaria Araujo!</strong></p>
+            <p>Ao aceitar este Termo de Consentimento ("<strong>Termo</strong>"), <strong>Você</strong> autoriza a</p>
+            <p><strong>DROGARIA ARAUJO S.A.,</strong> inscrita no CNPJ sob o nº 17.256.512/0001-16, com sede na Rua Curitiba, nº 327, Centro, Belo Horizonte/MG, CEP 30.170-120 ("<strong>Drogaria Araujo</strong>" ou "<strong>Nós</strong>"),</p>
+            <p>a utilizar seus dados pessoais, incluindo histórico de compras, dados de navegação e informações associadas, <strong>que podem incluir dados de saúde, classificados como sensíveis</strong>, para <strong>personalizar ofertas e comunicações de marketing direcionadas a Você.</strong></p>
+            
+            <aside class="legalText__box">
+              <h3>Histórico de compras e navegação</h3>
+              <p>Ao fornecer o seu consentimento, é importante compreender que seu histórico de compras e navegação, assim como as informações associadas, podem incluir:</p>
+              <ul>
+                <li>O interesse por medicamentos, testes, vacinas e outros produtos relacionados à saúde, ou a compra desses itens;</li>
+                <li>Informações constantes das receitas utilizadas para adquirir medicamentos.</li>
+              </ul>
+              <p>Essas informações <strong>podem incluir dados pessoais de saúde classificados como sensíveis</strong> ou permitir inferências a esse respeito.</p>
+              <p>Com base nessas informações, a <strong>Drogaria Araujo</strong> poderá enviar a <strong>Você</strong> ofertas, descontos, lembretes de compra e recomendações de produtos, adequados à sua experiência em nosso Site, Aplicativo, Drogatel, Whatsapp ou Lojas e garantir a adesão ao tratamento e uma melhor experiência de compra.</p>
+            </aside>
+            
+            <p>Se <strong>Você</strong> recusar ou revogar o consentimento, a <strong>Drogaria Araujo</strong> não utilizará os dados pessoais descritos acima para <strong>personalizar ofertas e comunicações</strong>. Essa escolha não impedirá o uso de nossos serviços nem a compra de nossos produtos, mas poderá limitar o recebimento de descontos, promoções, lembretes e condições especiais que dependam dessa personalização.</p>
+            <p><strong>Você</strong> continuará podendo aproveitar os descontos e as promoções oferecidos sem personalização aos clientes da <strong>Drogaria Araujo</strong>, observadas as condições de cada oferta.</p>
+            
+            <aside class="legalText__box">
+              <p>O não fornecimento deste consentimento não impede que a <strong>Drogaria Araujo</strong> trate seus dados pessoais para fins de marketing quando houver outra base legal aplicável, observados os requisitos da Lei Geral de Proteção de Dados ("<strong>LGPD</strong>").</p>
+              <p>Isso poderá ocorrer, por exemplo, na utilização de dados demográficos para publicidade fundamentada no legítimo interesse, desde que respeitados seus direitos e suas legítimas expectativas. Essa possibilidade não abrange o uso de dados de saúde ou de outros dados pessoais sensíveis.</p>
+            </aside>
+            
+            <h3>1. FINALIDADE DO TRATAMENTO</h3>
+            <p>A <strong>Drogaria Araujo</strong> considerará seu histórico de compras no Site, Aplicativo, Drogatel, Whatsapp ou Lojas, dados de navegação nos canais digitais e informações associadas para <strong>personalizar ofertas, descontos, realizar lembretes de compra, recomendações de produtos e outras comunicações publicitárias</strong> direcionadas a <strong>Você</strong>.</p>
+            
+            <h3>2. FORMA E DURAÇÃO DO TRATAMENTO</h3>
+            <p>A <strong>Drogaria Araujo</strong> tratará seus dados pessoais nos seguintes termos:</p>
+            <p><strong>2.1. Dados Tratados.</strong> A <strong>Drogaria Araujo</strong> poderá tratar os seguintes dados pessoais:</p>
+            <ol>
+              <li><strong>Dados de seu histórico de compras</strong>, como informações sobre produtos e serviços adquiridos, inclusive os relacionados à saúde, como medicamentos, testes e vacinas, além da loja, data, canal de compra (Site, Aplicativo, Drogatel, Whatsapp ou Lojas), frequência e valores das compras;</li>
+              <li><strong>Dados de compras provenientes de receitas</strong>, exclusivamente relacionados ao nome do produto, quantidade, data da compra;</li>
+              <li><strong>Dados sobre navegação</strong>, a exemplo de interações com produtos, serviços, campanhas e conteúdos, itens adicionados ao carrinho ou removidos dele, produtos marcados como favoritos, cliques, visualizações, histórico de mensagens trocadas conosco e outras informações sobre o uso de nossos canais digitais;</li>
+              <li><strong>Dados cadastrais</strong>, como nome, data de nascimento, endereço, sexo e outras informações utilizadas para identificar Você ou conhecer suas características demográficas;</li>
+              <li><strong>Dados de contato,</strong> em especial telefone, endereço de e-mail e preferências de contato, utilizados para enviar comunicações a Você.</li>
+            </ol>
+            
+            <p><strong>2.2. Origem dos dados.</strong> Os dados tratados podem ser:</p>
+            <ol>
+              <li>Fornecidos por <strong>Você</strong>, quando da realização de seu cadastro na Loja, Drogatel, Whatsapp, Aplicativo, Site ou quaisquer outros ambientes Araujo ou de terceiros, quando utilizados para a aquisição de produtos e serviços junto a Araujo;</li>
+              <li>Decorrentes de sua relação conosco, quando <strong>Você</strong> adquire e/ou utiliza produtos e serviços ou indica as suas preferências;</li>
+              <li>Coletados automaticamente, quando <strong>Você</strong> utiliza o nosso Aplicativo ou Site.</li>
+            </ol>
+            
+            <p><strong>2.3. Ações de publicidade.</strong> As principais ações publicitárias executadas pela <strong>Drogaria Araujo</strong> são:</p>
+            <ol>
+              <li><strong>Medicamento acabando</strong> e <strong>Jornada de Vacina</strong>, além de relembrar Você de quando o seu Medicamento está acabando ou da necessidade de seguir com as próximas doses de seu programa de vacinação, podemos oferecer descontos e ofertas para que <strong>Você</strong> continue com o seu tratamento.</li>
+              <li><strong>Baixou o Preço.</strong> Informamos quando um produto do seu potencial interesse sofreu uma redução relevante de preço.</li>
+              <li><strong>Carrinho Abandonado</strong>. Lembramos que <strong>Você</strong> interrompeu o processo de aquisição de um produto ou serviço.</li>
+              <li><strong>Leve de Novo</strong>. Fornecemos informações sobre a reposição de produtos que <strong>Você</strong> utiliza de forma recorrente.</li>
+              <li><strong>Compra Rápida</strong>. Personalizamos a sua experiência em nossa plataforma, criando um atalho para a recompra de itens de alta frequência ou relacionados a campanhas sazonais.</li>
+              <li><strong>Lista de Compras</strong>. Sugerimos produtos habitualmente adquiridos por <strong>Você</strong> ou recomendamos produtos que entendemos que podem ser de seu interesse com base em seu Histórico de Compras.</li>
+              <li><strong>Produtos complementares.</strong> Recomendamos para <strong>Você</strong> produtos complementares àquele escolhido/adquirido anteriormente ou alternativas com melhor relação entre quantidade, preço e benefício.</li>
+            </ol>
+            <p>Essas atividades não esgotam as atividades publicitárias da <strong>Drogaria Araujo</strong>, mas possibilitam uma visão geral das atividades executadas.</p>
+            
+            <aside class="legalText__box">
+              <p>Mesmo que <strong>Você</strong> não autorize o uso de seus dados para publicidade por meio deste Termo de Consentimento, a <strong>Drogaria Araujo</strong> poderá enviar lembretes sobre a segunda dose de uma vacina ou a continuidade de um tratamento quando essas comunicações integrarem um procedimento de cuidado realizado ou supervisionado por profissional de saúde, que possui obrigações legais e/ou deontológicas de orientá-lo sobre referidos procedimentos, garantindo a adesão ao tratamento.</p>
+              <p>Nesses casos, as mensagens terão conteúdo exclusivamente informativo e assistencial, sem ofertas, descontos ou incentivo à compra de produtos.</p>
+            </aside>
+            
+            <p><strong>2.4. Duração do Tratamento.</strong> A <strong>Drogaria Araujo</strong> poderá tratar seus dados para as finalidades previstas neste Termo pelo período necessário para alcançá-las, enquanto seu consentimento permanecer válido.</p>
+            <p>2.5. <strong>Profiling e Decisões Automatizadas</strong>. A personalização de ofertas envolve a análise automatizada de perfil de consumo para a seleção de promoções relevantes.</p>
+            <p>2.6. <strong>Anonimização</strong>. A revogação do consentimento não afetará o direito da <strong>Drogaria Araujo</strong> de utilizar dados anonimizados para fins estatísticos, de inteligência de negócios e aprimoramento de produtos e serviços, uma vez que tais dados não são considerados dados pessoais.</p>
+            <p>2.7. Ao aceitar este Termo, <strong>Você</strong> declara ser maior de 18 (dezoito) anos ou plenamente capaz para os atos da vida civil.</p>
+            
+            <h3>3. COMPARTILHAMENTO DE DADOS</h3>
+            <p>A <strong>Drogaria Araujo</strong> poderá compartilhar os seus dados pessoais com prestadores de serviço que nos apoiam nas atividades de marketing, inclusive para fins de disparo de mensagens, ou que realizam pesquisas de inteligência de mercado.</p>
+            <p>Esses prestadores de serviço atuarão como operadores da <strong>Drogaria Araujo</strong>, que será a controladora e, portanto, responsável pela tomada de decisões na atividade de tratamento.</p>
+            <p><strong>Programas de Benefício em</strong> Medicamentos (PBMs) e Laboratórios. O tratamento de dados para viabilizar descontos decorrentes de Programas de Benefício em Medicamentos (PBMs) das indústrias farmacêuticas atende a regras e termos de privacidade próprios definidos pelos respectivos administradores/laboratórios do programa, figurando a <strong>Drogaria Araujo</strong> como operadora no processamento dos referidos descontos nos pontos de venda.</p>
+            
+            <h3>4. DIREITOS DO TITULAR E REVOGAÇÃO DO CONSENTIMENTO</h3>
+            <p><strong>Você</strong> possui os direitos previstos na LGPD, detalhados em nossa Política de Privacidade. Para exercê-los, <strong>Você</strong> poderá utilizar o Formulário disponível no Portal de Privacidade da <strong>Drogaria Araujo</strong> (https://www.araujo.com.br/privacidade) ou o canal de contato indicado na Cláusula 5 deste Termo.</p>
+            <p><strong>Você</strong> também poderá, a qualquer momento, revogar seu consentimento e gerenciar suas preferências em nosso Site e/ou Aplicativo.</p>
+            
+            <aside class="legalText__box">
+              <p>Por meio dos mecanismos de gerenciamento de preferências, <strong>Você</strong> poderá escolher os canais pelos quais deseja preferencialmente receber comunicações da <strong>Drogaria Araujo</strong>, como e-mail, WhatsApp e SMS.</p>
+              <p>A desativação de um canal impede o envio de comunicações por esse meio, mas, por si só, não revoga o consentimento concedido neste Termo para o envio pelos demais canais selecionados. <strong>Você</strong> poderá revogar este consentimento a qualquer momento em nosso Site e/ou Aplicativo.</p>
+            </aside>
+            
+            <h3>5. DÚVIDAS?</h3>
+            <p>Em caso de dúvidas, <strong>Você</strong> poderá entrar em contato com a <strong>Drogaria Araujo</strong>, por meio do seu Encarregado de Proteção de Dados: dpo@araujo.com.br.</p>
+            
+            <h3>6. ALTERAÇÕES DESTE TERMO</h3>
+            <p>A <strong>Drogaria Araujo</strong> poderá atualizar este Termo periodicamente para refletir melhorias em nossos serviços ou adequações regulatórias. Quando houver alterações substanciais nas finalidades do tratamento de seus dados sensíveis, <strong>Você</strong> será notificado por e-mail ou aviso em nossos canais para a devida renovação de sua manifestação de vontade, caso necessário.</p>
+            <p>Publicado em 03 de dezembro de 2026.</p>
+          </div>
+        </div>
+      </div>
+      <div class="termsDrawer__footer js-terms-drawer-footer">
+        <button type="button" class="termsDrawer__accept js-terms-drawer-accept">Aceitar</button>
+      </div>
+    </div>
+  </div>
 
   <script>
     // Flip Cards
@@ -1541,9 +1844,9 @@
       if (!isLoggedIn) {
         container.innerHTML = `
           <div class="personalizationMulti__login">
-            <span class="personalizationMulti__eyebrow">?? �rea exclusiva</span>
+            <span class="personalizationMulti__eyebrow">🔒 Área exclusiva</span>
             <p class="personalizationMulti__loginText">Entre na sua conta para ativar os programas</p>
-            <p class="personalizationMulti__subText">Fa�a login ou cadastre-se para aproveitar todos os benef�cios.</p>
+            <p class="personalizationMulti__subText">Faça login ou cadastre-se para aproveitar todos os benefícios.</p>
             <a href="https://www.araujo.com.br/login?n=1" class="personalizationMulti__loginButton">
               <i class="newicon-plus"></i> Entrar ou Cadastrar
             </a>
@@ -1552,8 +1855,8 @@
         container.innerHTML = `
           <div class="personalizationMulti__login">
             <span class="personalizationMulti__eyebrow">? Falta pouco!</span>
-            <p class="personalizationMulti__loginText">Ative os programas e comece a receber seus benef�cios</p>
-            <p class="personalizationMulti__subText">Aceite os termos e escolha como deseja receber os alertas.</p>
+            <p class="personalizationMulti__loginText">Ative os programas e comece a receber seus benefícios</p>
+            <p class="personalizationMulti__subText">Gostaria de receber ofertas e comunicações personalizadas com base em dados de compras e navegação, que podem revelar dados de saúde, conforme detalhado no Termo de Consentimento.</p>
             <button type="button" class="personalizationMulti__loginButton js-trigger-program-action">
               <i class="newicon-plus"></i> Ativar Programas Agora
             </button>
@@ -1568,12 +1871,61 @@
               </svg>
               Programas ativos!
             </div>
-            <p class="optin-active-box__desc">Voc� est� recebendo alertas e benef�cios exclusivos da Araujo. Gerencie suas prefer�ncias na sua conta.</p>
+            <p class="optin-active-box__desc">Você está recebendo alertas e benefícios exclusivos da Araujo. Gerencie suas preferências na sua conta.</p>
           </div>`;
       }
     }
 
     renderOptinCard();
+
+    // Terms Drawer Modal
+    const termsDrawer = document.getElementById('termsDrawer');
+    
+    function openTermsDrawer() {
+      termsDrawer.classList.add('is-open');
+      document.body.classList.add('drawer-open');
+      // Focus no botão de fechar para acessibilidade
+      const closeBtn = termsDrawer.querySelector('.termsDrawer__close');
+      if (closeBtn) closeBtn.focus();
+    }
+    
+    function closeTermsDrawer() {
+      termsDrawer.classList.remove('is-open');
+      document.body.classList.remove('drawer-open');
+    }
+    
+    // Event listeners para abrir o drawer
+    document.addEventListener('click', function(e) {
+      if (e.target.closest('.js-trigger-program-action')) {
+        e.preventDefault();
+        openTermsDrawer();
+      }
+    });
+    
+    // Event listeners para fechar o drawer
+    document.querySelectorAll('.js-terms-drawer-close').forEach(el => {
+      el.addEventListener('click', closeTermsDrawer);
+    });
+    
+    // Fechar com tecla ESC
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && termsDrawer.classList.contains('is-open')) {
+        closeTermsDrawer();
+      }
+    });
+    
+    // Aceitar termos
+    document.querySelector('.js-terms-drawer-accept').addEventListener('click', function() {
+      closeTermsDrawer();
+      // Simula ativação do opt-in
+      if (isLoggedIn) {
+        hasOptin = true;
+        renderOptinCard();
+        // Atualiza o botão do QA simulator
+        document.querySelectorAll('.qa-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.qa-btn')[2].classList.add('active');
+      }
+    });
   </script>
 </body>
 </html>
