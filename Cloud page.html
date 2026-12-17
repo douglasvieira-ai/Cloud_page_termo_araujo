@@ -1,0 +1,1579 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <title>Benef�cios e Programas Araujo | Cuidado e Economia para Voc�</title>
+  <meta name="description" content="Conhe�a os 5 programas de benef�cios da Drogaria Araujo: Medicamento em Dia, Baixou o Pre�o, Calend�rio Vacinal Infantil, Segunda Dose de Vacinas e Leve de Novo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --araujo-blue-primary: #007AFF;
+      --araujo-blue-hover: #0062CC;
+      --araujo-navy: #003A74;
+      --araujo-navy-dark: #002855;
+      --araujo-blue-soft: #DBEDFF;
+      --araujo-blue-gradient: linear-gradient(135deg, #003A74 0%, #005BB5 55%, #007AFF 100%);
+      --araujo-yellow: #FABC40;
+      --araujo-yellow-text: #674603;
+      --araujo-green: #008A00;
+      --araujo-green-soft: #E6F6E6;
+      --araujo-cyan: #0085CA;
+      --text-primary: #25282C;
+      --text-body: #3A4046;
+      --text-muted: #7D8082;
+      --bg-page: #F6F8FB;
+      --bg-white: #FFFFFF;
+      --border-light: #E6E6E6;
+      --shadow-card: 0px 4px 20px rgba(74, 144, 226, 0.14);
+      --shadow-modal: 0px 12px 40px rgba(0, 35, 75, 0.25);
+      --radius-card: 20px;
+      --radius-pill: 100px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+    }
+
+    body {
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 24px;
+      }
+    }
+
+    /* ==================== BARRA DE SIMULA��O QA ==================== */
+    .qa-simulator-bar {
+      background: #1C1F24;
+      color: #fff;
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      z-index: 200;
+      position: relative;
+    }
+    .qa-simulator-bar span {
+      opacity: 0.85;
+      font-weight: 500;
+    }
+    .qa-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .qa-btn.active {
+      background: var(--araujo-blue-primary);
+      border-color: var(--araujo-blue-primary);
+    }
+
+    /* ==================== HEADER ==================== */
+    .araujo-header {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 14px rgba(74, 144, 226, 0.08);
+    }
+
+    .araujo-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .araujo-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .araujo-brand__tag {
+      display: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--araujo-blue-primary);
+      background: var(--araujo-blue-soft);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    @media (min-width: 768px) {
+      .araujo-brand__tag {
+        display: inline-block;
+      }
+    }
+
+    .header-account-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-body);
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-light);
+      background: #fff;
+      transition: 0.2s;
+    }
+
+    .header-account-btn:hover {
+      border-color: var(--araujo-blue-primary);
+      color: var(--araujo-blue-primary);
+    }
+
+    .header-account-btn svg {
+      color: var(--araujo-blue-primary);
+    }
+
+    /* ==================== HERO BANNER ==================== */
+    .hero-section {
+      background: var(--araujo-blue-gradient);
+      color: #fff;
+      padding: 44px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 40px;
+      }
+      .hero-section {
+        padding: 60px 0 72px;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--araujo-yellow);
+      color: var(--araujo-yellow-text);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.95rem, 1.4vw, 1.125rem);
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 620px;
+      margin-bottom: 24px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .hero-pill-link {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-pill-link:hover {
+      background: #fff;
+      color: var(--araujo-navy);
+    }
+
+    .hero-pill-link img {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* ==================== OPTIN CARD ==================== */
+    .optin-wrapper-card {
+      background: var(--bg-white);
+      color: var(--text-primary);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: 0 12px 32px rgba(0, 26, 58, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    .personalizationMulti__login {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .personalizationMulti__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--araujo-blue-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .personalizationMulti__loginText {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--araujo-navy);
+      line-height: 1.35;
+      margin: 0;
+    }
+
+    .personalizationMulti__subText {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .personalizationMulti__loginButton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      height: 48px;
+      background: var(--araujo-blue-primary);
+      color: #FFFFFF;
+      border: none;
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 0 24px;
+      transition: background 0.2s ease, transform 0.1s ease;
+      box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+    }
+
+    .personalizationMulti__loginButton:hover {
+      background: var(--araujo-blue-hover);
+    }
+
+    .newicon-plus {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      font-style: normal;
+      font-size: 16px;
+      line-height: 1;
+      font-weight: 700;
+    }
+    .newicon-plus::before {
+      content: "+";
+    }
+
+    .optin-active-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--araujo-green-soft);
+      border: 1px solid #B7E4B7;
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .optin-active-box__title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--araujo-green);
+    }
+
+    .optin-active-box__desc {
+      font-size: 13px;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    /* ==================== NAVEGA��O POR ABAS ==================== */
+    .programs-nav-bar {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+      padding: 14px 0;
+      position: sticky;
+      top: 68px;
+      z-index: 90;
+    }
+
+    .programs-nav-scroll {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding-bottom: 2px;
+    }
+
+    .programs-nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .program-tab-btn {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--text-body);
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .program-tab-btn:hover,
+    .program-tab-btn.active {
+      background: var(--araujo-blue-soft);
+      border-color: var(--araujo-blue-primary);
+      color: var(--araujo-navy);
+    }
+
+    /* ==================== SE��O PRINCIPAL DOS PROGRAMAS ==================== */
+    .programs-section {
+      padding: 40px 0 64px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-header__title {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 800;
+      color: var(--araujo-navy);
+      margin-bottom: 10px;
+    }
+
+    .section-header__desc {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .programs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    /* ==================== LP SERVICE HIGHLIGHT - CARDS DOS PROGRAMAS ==================== */
+    .lpServiceHighlight {
+      padding: 48px 0;
+      color: #34393F;
+      scroll-margin-top: 140px;
+    }
+
+    .lpServiceHighlight--blue {
+      background-color: #EBF5FF;
+    }
+
+    .lpServiceHighlight--amber {
+      background-color: #FFF8E6;
+    }
+
+    .lpServiceHighlight--green {
+      background-color: #E8F5E9;
+    }
+
+    .lpServiceHighlight--purple {
+      background-color: #F3E8FF;
+    }
+
+    .lpServiceHighlight--cyan {
+      background-color: #E0F7FA;
+    }
+
+    .lpServiceHighlight__inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlight {
+        padding: 64px 0;
+      }
+      .lpServiceHighlight__inner {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+        gap: 40px;
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .lpServiceHighlight {
+        padding: 80px 0;
+      }
+      .lpServiceHighlight__inner {
+        grid-template-columns: minmax(0, 1fr) 600px;
+        gap: 52px;
+      }
+    }
+
+    .lpServiceHighlight__seal {
+      display: block;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 16px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .lpServiceHighlight__tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--araujo-blue-primary);
+      margin-bottom: 8px;
+    }
+
+    .lpServiceHighlight__tag--amber {
+      color: #B87900;
+    }
+
+    .lpServiceHighlight__tag--green {
+      color: #2E7D32;
+    }
+
+    .lpServiceHighlight__tag--purple {
+      color: #6B3FA0;
+    }
+
+    .lpServiceHighlight__tag--cyan {
+      color: #0085CA;
+    }
+
+    .lpServiceHighlight__title {
+      margin: 0 0 12px;
+      color: var(--araujo-navy);
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlight__title {
+        position: relative;
+        padding-left: 24px;
+        font-size: 32px;
+      }
+      .lpServiceHighlight__title::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 6px;
+        height: 100%;
+        border-radius: 3px;
+        background-color: var(--araujo-blue-primary);
+      }
+      .lpServiceHighlight__title--amber::before {
+        background-color: #B87900;
+      }
+      .lpServiceHighlight__title--green::before {
+        background-color: #2E7D32;
+      }
+      .lpServiceHighlight__title--purple::before {
+        background-color: #6B3FA0;
+      }
+      .lpServiceHighlight__title--cyan::before {
+        background-color: #0085CA;
+      }
+    }
+
+    .lpServiceHighlight__text {
+      margin: 0 0 20px;
+      color: var(--text-body);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlight__text {
+        padding-left: 24px;
+        font-size: 16px;
+      }
+    }
+
+    .lpServiceHighlight__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlight__actions {
+        padding-left: 24px;
+      }
+    }
+
+    .lpServiceHighlight__button {
+      display: inline-block;
+      box-sizing: border-box;
+      padding: 0 24px;
+      border: 1px solid var(--araujo-blue-primary);
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 44px;
+      text-align: center;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .lpServiceHighlight__button--outline {
+      background-color: transparent;
+      color: var(--araujo-blue-primary);
+    }
+
+    .lpServiceHighlight__button--outline:hover {
+      background-color: var(--araujo-blue-primary);
+      color: #fff;
+    }
+
+    .lpServiceHighlight__button--filled {
+      background-color: var(--araujo-blue-primary);
+      color: #fff;
+    }
+
+    .lpServiceHighlight__button--filled:hover {
+      background-color: var(--araujo-blue-hover);
+    }
+
+    /* ==================== VISUAL PANEL ==================== */
+    .lpServiceHighlight__visual {
+      position: relative;
+      padding: 20px;
+      border-radius: 16px;
+      background-color: var(--araujo-blue-primary);
+    }
+
+    .lpServiceHighlight__visual--amber {
+      background-color: #F59E0B;
+    }
+
+    .lpServiceHighlight__visual--green {
+      background-color: #2E7D32;
+    }
+
+    .lpServiceHighlight__visual--purple {
+      background-color: #6B3FA0;
+    }
+
+    .lpServiceHighlight__visual--cyan {
+      background-color: #0085CA;
+    }
+
+    .lpServiceHighlight__panelTitle {
+      position: relative;
+      padding-left: 16px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .lpServiceHighlight__panelTitle::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 4px;
+      border-radius: 2px;
+      background-color: #fff;
+    }
+
+    .lpServiceHighlight__panelTitle p {
+      margin: 0;
+    }
+
+    .lpServiceHighlight__panelTitle strong {
+      display: block;
+      padding: 6px 0;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlight__panelTitle {
+        font-size: 18px;
+      }
+      .lpServiceHighlight__panelTitle strong {
+        font-size: 24px;
+      }
+    }
+
+    /* ==================== FLIP CARDS ==================== */
+    .lpServiceHighlight__cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 500px) {
+      .lpServiceHighlight__cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .lpFlipCard {
+      position: relative;
+      width: 100%;
+      min-height: 100px;
+      padding: 0;
+      border: none;
+      border-radius: 12px;
+      background: transparent;
+      cursor: pointer;
+      perspective: 1000px;
+    }
+
+    .lpFlipCard__inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 100px;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .lpFlipCard[aria-pressed="true"] .lpFlipCard__inner {
+      transform: rotateY(180deg);
+    }
+
+    .lpFlipCard__face {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      min-height: 100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      border-radius: 12px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    .lpFlipCard__face--front {
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--text-primary);
+    }
+
+    .lpFlipCard__face--back {
+      background: rgba(255, 255, 255, 1);
+      color: var(--text-body);
+      transform: rotateY(180deg);
+      font-size: 12px;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .lpFlipCard__icon {
+      width: 36px;
+      height: 36px;
+      margin-bottom: 8px;
+      object-fit: contain;
+    }
+
+    .lpFlipCard__name {
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      color: var(--araujo-navy);
+    }
+
+    .lpFlipCard__description {
+      font-size: 11px;
+      line-height: 1.4;
+    }
+
+    /* ==================== FOOTER STRIP ==================== */
+    .lpServiceHighlight__footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .channels-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .channel-pill {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+      font-weight: 600;
+      font-size: 10px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    /* ==================== LP SERVICE HIGHLIGHT COM FOTO ==================== */
+    .lpServiceHighlightPhoto {
+      padding: 48px 0;
+      color: #34393F;
+      scroll-margin-top: 140px;
+    }
+
+    .lpServiceHighlightPhoto--beige {
+      background-color: #F8EBE1;
+    }
+    .lpServiceHighlightPhoto--amber {
+      background-color: #FFF8E6;
+    }
+
+    .lpServiceHighlightPhoto--green {
+      background-color: #E8F5E9;
+    }
+
+    .lpServiceHighlightPhoto--cyan {
+      background-color: #E0F7FA;
+    }
+
+    .lpServiceHighlightPhoto--purple {
+      background-color: #F3E8FF;
+    }
+
+    /* Button color variants */
+    .lpServiceHighlightPhoto__button--amber {
+      border-color: #B87900;
+      color: #B87900;
+    }
+    .lpServiceHighlightPhoto__button--amber:hover {
+      background-color: #B87900;
+      color: #fff;
+    }
+
+    .lpServiceHighlightPhoto__button--green {
+      border-color: #2E7D32;
+      color: #2E7D32;
+    }
+    .lpServiceHighlightPhoto__button--green:hover {
+      background-color: #2E7D32;
+      color: #fff;
+    }
+
+    .lpServiceHighlightPhoto__button--cyan {
+      border-color: #0085CA;
+      color: #0085CA;
+    }
+    .lpServiceHighlightPhoto__button--cyan:hover {
+      background-color: #0085CA;
+      color: #fff;
+    }
+
+    .lpServiceHighlightPhoto__button--purple {
+      border-color: #6B3FA0;
+      color: #6B3FA0;
+    }
+    .lpServiceHighlightPhoto__button--purple:hover {
+      background-color: #6B3FA0;
+      color: #fff;
+    }
+
+    /* Services panel color variants */
+    .lpServiceHighlightPhoto__servicesPanel--amber .lpServiceHighlightPhoto__servicesHeader,
+    .lpServiceHighlightPhoto__servicesPanel--amber .lpServiceHighlightPhoto__serviceCard {
+      background-color: #B87900;
+    }
+
+    .lpServiceHighlightPhoto__servicesPanel--green .lpServiceHighlightPhoto__servicesHeader,
+    .lpServiceHighlightPhoto__servicesPanel--green .lpServiceHighlightPhoto__serviceCard {
+      background-color: #2E7D32;
+    }
+
+    .lpServiceHighlightPhoto__servicesPanel--cyan .lpServiceHighlightPhoto__servicesHeader,
+    .lpServiceHighlightPhoto__servicesPanel--cyan .lpServiceHighlightPhoto__serviceCard {
+      background-color: #0085CA;
+    }
+
+    .lpServiceHighlightPhoto__servicesPanel--purple .lpServiceHighlightPhoto__servicesHeader,
+    .lpServiceHighlightPhoto__servicesPanel--purple .lpServiceHighlightPhoto__serviceCard {
+      background-color: #6B3FA0;
+    }
+
+
+    .lpServiceHighlightPhoto__inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .lpServiceHighlightPhoto {
+        padding: 64px 0;
+      }
+      .lpServiceHighlightPhoto__inner {
+        grid-template-columns: 1fr auto 1fr;
+        gap: 40px;
+      }
+    }
+
+    /* Coluna Esquerda: Conte�do */
+    .lpServiceHighlightPhoto__content {
+      max-width: 400px;
+    }
+
+    .lpServiceHighlightPhoto__brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .lpServiceHighlightPhoto__brandIcon {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+
+    .lpServiceHighlightPhoto__brandText {
+      font-size: 14px;
+      font-weight: 600;
+      color: #E63946;
+    }
+
+    .lpServiceHighlightPhoto__title {
+      position: relative;
+      margin: 0 0 16px;
+      padding-left: 20px;
+      color: var(--araujo-navy, #1A3C6E);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .lpServiceHighlightPhoto__title::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      border-radius: 3px;
+      background-color: var(--araujo-blue-primary, #007AFF);
+    }
+
+    @media (min-width: 768px) {
+      .lpServiceHighlightPhoto__title {
+        font-size: 32px;
+      }
+    }
+
+    .lpServiceHighlightPhoto__text {
+      margin: 0 0 24px;
+      padding-left: 20px;
+      color: #575D63;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .lpServiceHighlightPhoto__actions {
+      padding-left: 20px;
+    }
+
+    .lpServiceHighlightPhoto__button {
+      display: inline-block;
+      box-sizing: border-box;
+      padding: 12px 28px;
+      border: 2px solid var(--araujo-navy, #1A3C6E);
+      border-radius: 8px;
+      background: transparent;
+      color: var(--araujo-navy, #1A3C6E);
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lpServiceHighlightPhoto__button:hover {
+      background-color: var(--araujo-navy, #1A3C6E);
+      color: #fff;
+    }
+
+    /* Coluna Central: Imagem */
+    .lpServiceHighlightPhoto__imageWrapper {
+      position: relative;
+      display: none;
+    }
+
+    @media (min-width: 992px) {
+      .lpServiceHighlightPhoto__imageWrapper {
+        display: block;
+      }
+    }
+
+    .lpServiceHighlightPhoto__image {
+      display: block;
+      width: 280px;
+      height: 360px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Coluna Direita: Painel de Servi�os */
+    .lpServiceHighlightPhoto__servicesPanel {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .lpServiceHighlightPhoto__servicesHeader {
+      background-color: var(--araujo-blue-primary, #007AFF);
+      color: #fff;
+      padding: 20px 24px;
+      border-radius: 16px;
+      text-align: left;
+      min-width: 160px;
+    }
+
+    .lpServiceHighlightPhoto__servicesLabel {
+      display: block;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    .lpServiceHighlightPhoto__servicesTitle {
+      display: block;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 4px 0;
+    }
+
+    .lpServiceHighlightPhoto__servicesList {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .lpServiceHighlightPhoto__serviceCard {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background-color: var(--araujo-blue-primary, #007AFF);
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 12px;
+      min-width: 180px;
+    }
+
+    .lpServiceHighlightPhoto__serviceIcon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .lpServiceHighlightPhoto__serviceIcon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .lpServiceHighlightPhoto__serviceText {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    /* Responsivo Mobile */
+    @media (max-width: 991px) {
+      .lpServiceHighlightPhoto__content {
+        max-width: 100%;
+        text-align: center;
+      }
+      
+      .lpServiceHighlightPhoto__brand {
+        justify-content: center;
+      }
+      
+      .lpServiceHighlightPhoto__title {
+        padding-left: 0;
+      }
+      
+      .lpServiceHighlightPhoto__title::before {
+        display: none;
+      }
+      
+      .lpServiceHighlightPhoto__text {
+        padding-left: 0;
+      }
+      
+      .lpServiceHighlightPhoto__actions {
+        padding-left: 0;
+      }
+      
+      .lpServiceHighlightPhoto__servicesPanel {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .lpServiceHighlightPhoto__servicesHeader {
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+      }
+      
+      .lpServiceHighlightPhoto__servicesList {
+        width: 100%;
+        max-width: 300px;
+      }
+      
+      .lpServiceHighlightPhoto__serviceCard {
+        width: 100%;
+        justify-content: flex-start;
+      }
+    }
+
+    /* ==================== BOTTOM CTA ==================== */
+    .bottom-cta-banner {
+      background: var(--bg-white);
+      border-radius: var(--radius-card);
+      border: 1px solid #D6E7FA;
+      padding: 32px 24px;
+      margin-top: 40px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+
+    @media (min-width: 992px) {
+      .bottom-cta-banner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 36px 40px;
+      }
+    }
+
+    /* ==================== FOOTER ==================== */
+    .araujo-footer {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      padding: 32px 0;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .araujo-footer__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      margin-bottom: 16px;
+      color: var(--araujo-navy);
+      font-weight: 500;
+    }
+
+    .araujo-footer__links a:hover {
+      color: var(--araujo-blue-primary);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE SIMULA��O QA -->
+  <div class="qa-simulator-bar" id="qaBar">
+    <span>Simulador de Cen�rio (CRM):</span>
+    <button type="button" class="qa-btn active" onclick="setAuthState(false, false, this)">1. Cliente Deslogado</button>
+    <button type="button" class="qa-btn" onclick="setAuthState(true, false, this)">2. Logado SEM Opt-in</button>
+    <button type="button" class="qa-btn" onclick="setAuthState(true, true, this)">3. Logado COM Opt-in</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="araujo-header">
+    <div class="container araujo-header__inner">
+      <a href="https://www.araujo.com.br/" class="araujo-brand" aria-label="Drogaria Araujo">
+        <img width="150" height="28" src="data:image/webp;base64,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" alt="Drogaria Araujo" style="height: 28px; width: auto;">
+        <span class="araujo-brand__tag">Programas de Benef�cios</span>
+      </a>
+      <div class="araujo-header__actions">
+        <a href="https://www.araujo.com.br/login?n=1" id="headerAccountLink" class="header-account-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span id="headerAccountText">Entrar ou Cadastrar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          <span>?</span> Cuidado Proativo &amp; Economia
+        </div>
+        <h1 class="hero-title">Benef�cios Araujo pensados para cuidar de voc� todos os dias</h1>
+        <p class="hero-subtitle">
+          Ative gratuitamente os programas inteligentes da Drogaria Araujo e receba lembretes de tratamento, alertas de vacinas, avisos de queda de pre�o e atalhos para os produtos que voc� mais usa.
+        </p>
+        <div class="hero-pills">
+          <a href="#medicamento-em-dia" class="hero-pill-link"><img src="SCR/frasco medicamento.svg" alt="" aria-hidden="true">Medicamento em Dia</a>
+          <a href="#baixou-o-preco" class="hero-pill-link"><img src="SCR/baixou o pre�o.svg" alt="" aria-hidden="true">Baixou o Pre�o</a>
+          <a href="#calendario-vacinal" class="hero-pill-link"><img src="SCR/calend�rio vacinal.svg" alt="" aria-hidden="true">Calend�rio Vacinal Infantil</a>
+          <a href="#segunda-dose" class="hero-pill-link"><img src="SCR/segunda dose.svg" alt="" aria-hidden="true">Segunda Dose de Vacinas</a>
+          <a href="#leve-de-novo" class="hero-pill-link"><img src="SCR/leve de novo.svg" alt="" aria-hidden="true">Leve de Novo</a>
+        </div>
+      </div>
+
+      <div class="optin-wrapper-card" id="optinCardContainer">
+        <!-- Renderizado dinamicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVEGA��O -->
+  <nav class="programs-nav-bar" aria-label="Navega��o dos Programas Araujo">
+    <div class="container programs-nav-scroll">
+      <a href="#medicamento-em-dia" class="program-tab-btn active">1. Medicamento em Dia</a>
+      <a href="#baixou-o-preco" class="program-tab-btn">2. Baixou o Pre�o</a>
+      <a href="#calendario-vacinal" class="program-tab-btn">3. Calend�rio Vacinal Infantil</a>
+      <a href="#segunda-dose" class="program-tab-btn">4. Segunda Dose de Vacinas</a>
+      <a href="#leve-de-novo" class="program-tab-btn">5. Leve de Novo</a>
+    </div>
+  </nav>
+
+  <!-- CONTE�DO PRINCIPAL -->
+  <main class="programs-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-header__title">Conhe�a os 5 Programas Araujo</h2>
+        <p class="section-header__desc">
+          Uma experi�ncia integrada entre Site, App, WhatsApp, Drogatel e nossas lojas f�sicas para facilitar sua rotina de sa�de e bem-estar.
+        </p>
+      </div>
+    </div>
+
+    <!-- 1. MEDICAMENTO EM DIA - Layout com Foto -->
+    <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--beige" id="medicamento-em-dia">
+      <div class="container lpServiceHighlightPhoto__inner">
+        <!-- Coluna Esquerda: Conte�do Texto -->
+        <div class="lpServiceHighlightPhoto__content">
+          <div class="lpServiceHighlightPhoto__brand">
+            <img src="SCR/frasco medicamento.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #007AFF;">Sa�de</span></span>
+          </div>
+          <h2 class="lpServiceHighlightPhoto__title">Seu tratamento, sempre<br>em dia</h2>
+          <p class="lpServiceHighlightPhoto__text">
+            Conheça nosso programa de Medicamento em Dia.
+          </p>
+          <div class="lpServiceHighlightPhoto__actions">
+            <button type="button" class="lpServiceHighlightPhoto__button js-trigger-program-action">Ativar Programa</button>
+          </div>
+        </div>
+
+        <!-- Coluna Central: Imagem -->
+        <div class="lpServiceHighlightPhoto__imageWrapper">
+          <img 
+            src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop&crop=faces" 
+            alt="Profissional de sa�de sorrindo" 
+            class="lpServiceHighlightPhoto__image"
+          >
+        </div>
+
+        <!-- Coluna Direita: Cards de Servi�os -->
+        <div class="lpServiceHighlightPhoto__servicesPanel">
+          <div class="lpServiceHighlightPhoto__servicesHeader">
+            <span class="lpServiceHighlightPhoto__servicesLabel">O serviço de</span>
+            <strong class="lpServiceHighlightPhoto__servicesTitle">Medicamento<br>em Dia</strong>
+            <span class="lpServiceHighlightPhoto__servicesLabel">inclui:</span>
+          </div>
+          <div class="lpServiceHighlightPhoto__servicesList">
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM9 17H7V10H9V17ZM13 17H11V7H13V17ZM17 17H15V13H17V17Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="lpServiceHighlightPhoto__serviceText">Cálculo de<br>Posologia</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12.5 7H11V13L16.25 16.15L17 14.92L12.5 12.25V7Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="lpServiceHighlightPhoto__serviceText">Lembrete<br>7 dias antes</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1ZM10 17L6 13L7.41 11.59L10 14.17L16.59 7.58L18 9L10 17Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="lpServiceHighlightPhoto__serviceText">Reserva<br>Prioritária</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- 2. BAIXOU O PREÇO - Layout com Foto -->
+    <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--amber" id="baixou-o-preco">
+      <div class="container lpServiceHighlightPhoto__inner">
+        <div class="lpServiceHighlightPhoto__content">
+          <div class="lpServiceHighlightPhoto__brand">
+            <img src="SCR/baixou o preço.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #B87900;">Economia</span></span>
+          </div>
+          <h2 class="lpServiceHighlightPhoto__title">Economia inteligente<br>para você</h2>
+          <p class="lpServiceHighlightPhoto__text">Conheça nosso programa Baixou o Preço.</p>
+          <div class="lpServiceHighlightPhoto__actions">
+            <button type="button" class="lpServiceHighlightPhoto__button lpServiceHighlightPhoto__button--amber js-trigger-program-action">Ativar Alertas</button>
+          </div>
+        </div>
+        <div class="lpServiceHighlightPhoto__imageWrapper">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=500&fit=crop" alt="Pessoa satisfeita com economia" class="lpServiceHighlightPhoto__image">
+        </div>
+        <div class="lpServiceHighlightPhoto__servicesPanel lpServiceHighlightPhoto__servicesPanel--amber">
+          <div class="lpServiceHighlightPhoto__servicesHeader">
+            <span class="lpServiceHighlightPhoto__servicesLabel">O programa</span>
+            <strong class="lpServiceHighlightPhoto__servicesTitle">Baixou o<br>Preço</strong>
+            <span class="lpServiceHighlightPhoto__servicesLabel">oferece:</span>
+          </div>
+          <div class="lpServiceHighlightPhoto__servicesList">
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Radar de<br>Ofertas</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12.5 7H11V13L16.25 16.15L17 14.92L12.5 12.25V7Z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Carência de<br>20 dias</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6H2V20C2 21.1 2.9 22 4 22H18V20H4V6ZM20 2H8C6.9 2 6 2.9 6 4V16C6 17.1 6.9 18 8 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Vitrine<br>Personalizada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+            <!-- 3. CALENDÁRIO VACINAL - Layout com Foto -->
+    <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--green" id="calendario-vacinal">
+      <div class="container lpServiceHighlightPhoto__inner">
+        <div class="lpServiceHighlightPhoto__content">
+          <div class="lpServiceHighlightPhoto__brand">
+            <img src="SCR/calendário vacinal.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #2E7D32;">Vacinas</span></span>
+          </div>
+          <h2 class="lpServiceHighlightPhoto__title">Proteção desde os<br>primeiros meses</h2>
+          <p class="lpServiceHighlightPhoto__text">Conheça nosso programa Calendário Vacinal Infantil.</p>
+          <div class="lpServiceHighlightPhoto__actions">
+            <button type="button" class="lpServiceHighlightPhoto__button lpServiceHighlightPhoto__button--green js-trigger-program-action">Acompanhar Vacinas</button>
+          </div>
+        </div>
+        <div class="lpServiceHighlightPhoto__imageWrapper">
+          <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=400&h=500&fit=crop" alt="Bebê saudável" class="lpServiceHighlightPhoto__image">
+        </div>
+        <div class="lpServiceHighlightPhoto__servicesPanel lpServiceHighlightPhoto__servicesPanel--green">
+          <div class="lpServiceHighlightPhoto__servicesHeader">
+            <span class="lpServiceHighlightPhoto__servicesLabel">O programa</span>
+            <strong class="lpServiceHighlightPhoto__servicesTitle">Calendário<br>Vacinal</strong>
+            <span class="lpServiceHighlightPhoto__servicesLabel">inclui:</span>
+          </div>
+          <div class="lpServiceHighlightPhoto__servicesList">
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM9 10H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Alertas por<br>Idade</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Protocolo<br>SBP/PNI</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Conteúdo<br>para Pais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- 4. SEGUNDA DOSE - Layout com Foto -->
+    <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--cyan" id="segunda-dose">
+      <div class="container lpServiceHighlightPhoto__inner">
+        <div class="lpServiceHighlightPhoto__content">
+          <div class="lpServiceHighlightPhoto__brand">
+            <img src="SCR/segunda dose.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #0085CA;">Imunização</span></span>
+          </div>
+          <h2 class="lpServiceHighlightPhoto__title">Esquema vacinal<br>completo</h2>
+          <p class="lpServiceHighlightPhoto__text">Conheça nosso programa Segunda Dose de Vacinas.</p>
+          <div class="lpServiceHighlightPhoto__actions">
+            <button type="button" class="lpServiceHighlightPhoto__button lpServiceHighlightPhoto__button--cyan js-trigger-program-action">Ativar Lembrete</button>
+          </div>
+        </div>
+        <div class="lpServiceHighlightPhoto__imageWrapper">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop" alt="Profissional aplicando vacina" class="lpServiceHighlightPhoto__image">
+        </div>
+        <div class="lpServiceHighlightPhoto__servicesPanel lpServiceHighlightPhoto__servicesPanel--cyan">
+          <div class="lpServiceHighlightPhoto__servicesHeader">
+            <span class="lpServiceHighlightPhoto__servicesLabel">O programa</span>
+            <strong class="lpServiceHighlightPhoto__servicesTitle">Segunda<br>Dose</strong>
+            <span class="lpServiceHighlightPhoto__servicesLabel">garante:</span>
+          </div>
+          <div class="lpServiceHighlightPhoto__servicesList">
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Cálculo<br>Automático</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Timing<br>Perfeito</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Histórico<br>Unificado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEVE DE NOVO - Layout com Foto -->
+    <section class="lpServiceHighlightPhoto lpServiceHighlightPhoto--purple" id="leve-de-novo">
+      <div class="container lpServiceHighlightPhoto__inner">
+        <div class="lpServiceHighlightPhoto__content">
+          <div class="lpServiceHighlightPhoto__brand">
+            <img src="SCR/leve de novo.svg" alt="" class="lpServiceHighlightPhoto__brandIcon">
+            <span class="lpServiceHighlightPhoto__brandText">Araujo <span style="color: #6B3FA0;">Reposição</span></span>
+          </div>
+          <h2 class="lpServiceHighlightPhoto__title">Reposição prática<br>do dia a dia</h2>
+          <p class="lpServiceHighlightPhoto__text">Conheça nosso programa Leve de Novo.</p>
+          <div class="lpServiceHighlightPhoto__actions">
+            <button type="button" class="lpServiceHighlightPhoto__button lpServiceHighlightPhoto__button--purple js-trigger-program-action">Ativar Reposição</button>
+          </div>
+        </div>
+        <div class="lpServiceHighlightPhoto__imageWrapper">
+          <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=500&fit=crop" alt="Produtos de beleza e higiene" class="lpServiceHighlightPhoto__image">
+        </div>
+        <div class="lpServiceHighlightPhoto__servicesPanel lpServiceHighlightPhoto__servicesPanel--purple">
+          <div class="lpServiceHighlightPhoto__servicesHeader">
+            <span class="lpServiceHighlightPhoto__servicesLabel">O programa</span>
+            <strong class="lpServiceHighlightPhoto__servicesTitle">Leve de<br>Novo</strong>
+            <span class="lpServiceHighlightPhoto__servicesLabel">oferece:</span>
+          </div>
+          <div class="lpServiceHighlightPhoto__servicesList">
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Previsão de<br>Consumo</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Fast<br>Checkout</span>
+            </div>
+            <div class="lpServiceHighlightPhoto__serviceCard">
+              <span class="lpServiceHighlightPhoto__serviceIcon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg></span>
+              <span class="lpServiceHighlightPhoto__serviceText">Lembrete<br>na Loja</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </main>
+
+  <!-- FOOTER -->
+  <footer class="araujo-footer">
+    <div class="container">
+      <div class="araujo-footer__links">
+        <a href="https://www.araujo.com.br/termos-de-uso">Termos de Uso</a>
+        <a href="https://www.araujo.com.br/politica-de-privacidade">Pol�tica de Privacidade</a>
+        <a href="https://www.araujo.com.br/fale-conosco">Fale Conosco</a>
+      </div>
+      <p>� 2024 Drogaria Araujo S.A. Todos os direitos reservados. CNPJ: 17.256.512/0001-87</p>
+    </div>
+  </footer>
+
+  <script>
+    // Flip Cards
+    document.querySelectorAll('.js-lpFlipCard').forEach(card => {
+      card.addEventListener('click', function() {
+        const isPressed = this.getAttribute('aria-pressed') === 'true';
+        this.setAttribute('aria-pressed', !isPressed);
+      });
+    });
+
+    // Simulador QA
+    let isLoggedIn = false;
+    let hasOptin = false;
+
+    function setAuthState(logged, optin, btn) {
+      isLoggedIn = logged;
+      hasOptin = optin;
+      document.querySelectorAll('.qa-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderOptinCard();
+    }
+
+    function renderOptinCard() {
+      const container = document.getElementById('optinCardContainer');
+      if (!isLoggedIn) {
+        container.innerHTML = `
+          <div class="personalizationMulti__login">
+            <span class="personalizationMulti__eyebrow">?? �rea exclusiva</span>
+            <p class="personalizationMulti__loginText">Entre na sua conta para ativar os programas</p>
+            <p class="personalizationMulti__subText">Fa�a login ou cadastre-se para aproveitar todos os benef�cios.</p>
+            <a href="https://www.araujo.com.br/login?n=1" class="personalizationMulti__loginButton">
+              <i class="newicon-plus"></i> Entrar ou Cadastrar
+            </a>
+          </div>`;
+      } else if (!hasOptin) {
+        container.innerHTML = `
+          <div class="personalizationMulti__login">
+            <span class="personalizationMulti__eyebrow">? Falta pouco!</span>
+            <p class="personalizationMulti__loginText">Ative os programas e comece a receber seus benef�cios</p>
+            <p class="personalizationMulti__subText">Aceite os termos e escolha como deseja receber os alertas.</p>
+            <button type="button" class="personalizationMulti__loginButton js-trigger-program-action">
+              <i class="newicon-plus"></i> Ativar Programas Agora
+            </button>
+          </div>`;
+      } else {
+        container.innerHTML = `
+          <div class="optin-active-box">
+            <div class="optin-active-box__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Programas ativos!
+            </div>
+            <p class="optin-active-box__desc">Voc� est� recebendo alertas e benef�cios exclusivos da Araujo. Gerencie suas prefer�ncias na sua conta.</p>
+          </div>`;
+      }
+    }
+
+    renderOptinCard();
+  </script>
+</body>
+</html>
